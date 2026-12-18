@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Объявление</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&family=Tektur:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <a class="header__logo" href="../index.html">Доска объявлений</a>
+      <nav class="header__nav">
+        <div class="header__menu">
+          <a class="header__link header__link--active" href="../index.html">Объявления</a>
+        </div>
+        <div class="header__menu">
+          <a class="header__link" href="login.html" id="login-link">Войти</a>
+          <a class="header__link" href="register.html" id="register-link">Регистрация</a>
+          <button class="header__link" type="button" id="logout-button" hidden>Выйти</button>
+        </div>
+      </nav>
+    </header>
+    <section class="banner banner--small"></section>
+
+    <main class="main">
+      <p class="message" id="ad-message"></p>
+      <a class="button" href="login.html" id="ad-login" hidden>Войти</a>
+
+      <article class="detail" id="ad-content" hidden>
+        <div class="detail__head">
+          <h1 class="title detail__title" id="ad-title"></h1>
+          <p class="detail__price" id="ad-price"></p>
+        </div>
+        <p class="detail__date" id="ad-date"></p>
+        <p class="detail__description" id="ad-description"></p>
+        <div class="author">
+          <span class="author__avatar" id="ad-avatar"></span>
+          <div>
+            <p class="author__name" id="ad-author"></p>
+            <p class="author__role">Автор</p>
+          </div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="footer">
+      <div class="footer__top">
+        <a class="footer__logo" href="../index.html">Доска объявлений</a>
+        <nav class="footer__columns">
+          <div class="footer__column">
+            <h3 class="footer__title">Сайт</h3>
+            <a class="footer__link" href="../index.html">Объявления</a>
+            <a class="footer__link" href="create.html">Сделать объявление</a>
+            <a class="footer__link" href="#">О нас</a>
+          </div>
+          <div class="footer__column">
+            <h3 class="footer__title">Аккаунт</h3>
+            <a class="footer__link" href="login.html">Войти</a>
+            <a class="footer__link" href="register.html">Регистрация</a>
+            <a class="footer__link" href="#">Мои объявления</a>
+          </div>
+          <div class="footer__column">
+            <h3 class="footer__title">Помощь</h3>
+            <a class="footer__link" href="#">Правила</a>
+            <a class="footer__link" href="#">Поддержка</a>
+            <a class="footer__link" href="#">Контакты</a>
+          </div>
+        </nav>
+      </div>
+      <div class="footer__bottom">
+        <div class="footer__buttons">
+          <a class="footer__button" href="#">Telegram</a>
+          <a class="footer__button" href="#">ВКонтакте</a>
+          <a class="footer__button" href="#">Почта</a>
+        </div>
+        <p class="footer__text">Все права защищены.</p>
+      </div>
+    </footer>
+  </div>
+
+  <script src="../js/common.js"></script>
+  <script src="../js/pages/ad.js"></script>
+</body>
+</html>
